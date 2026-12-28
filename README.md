@@ -1,19 +1,19 @@
-<div align="center">Rolex AI — Multimodal Desktop Companion
+<div Rolex="center">Rolex AI — Multimodal Desktop Companion
 
 An expressive, local-first AI desktop companion combining a WebGL visual persona, dual-stream voice interaction, autonomous OS automation, biometric FaceLock, and persistent dual-layer memory.
 
-""Platform" (https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)" (https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest)
+""Platform" (https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=for-the-badge&logo=windows&logoColor=white)" (https://github.com/ajazahmad04200-cmyk /Stonic-AI-Cracked/releases/latest)
 ""Framework" (https://img.shields.io/badge/Framework-Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)" (#system-architecture)
 ""Runtime" (https://img.shields.io/badge/AI-Local%20First-6E40C9?style=for-the-badge)" (#key-features)
 ""Release" (https://img.shields.io/badge/Version-v3.1.24-2EA44F?style=for-the-badge)" (https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest)
 
-<br />""Download Installer" (https://img.shields.io/badge/Download%20Windows%20Installer-Rolex--Setup--3.1.24.exe-2563EB?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest)
+<br />""Download Installer" (https://img.shields.io/badge/Download%20Windows%20Installer-Rolex--Setup--3.1.24.exe-2563EB?style=for-the-badge&logo=github&logoColor=white)" (https://github.com/ajazahmad04200-cmyk /Stonic-AI-Cracked/releases/latest)
 
 <br /><br />
 
 <img src="./assets/ania-ui-main.jpg" alt="Rolex AI — Desktop Companion Interface" width="820" /></div>---
 
-«Distribution Notice: The application source code is kept private to protect proprietary implementation details. Compiled, ready-to-run Windows x64 builds ("Rolex-Setup-3.1.24.exe") are published via "GitHub Releases" (https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest).»
+«Distribution Notice: The application source code is kept private to protect proprietary implementation details. Compiled, ready-to-run Windows x64 builds ("Rolex-Setup-3.1.24.exe") are published via "GitHub Releases" (https://github.com/ajazahmad04200-cmyk /Stonic-AI-Cracked/releases/latest).»
 
 ---
 
