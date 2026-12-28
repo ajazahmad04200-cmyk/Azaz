@@ -128,7 +128,8 @@ System Requirements
 
 Quick Start
 
-1. Navigate to the "GitHub Releases" (https://github.com/rajpoot-8047/Stonic-AI-Cracked/releases/latest) page.
+1. Navigate to the "GitHub Releases" (https://github.com/ajazahmad04200-cmyk
+ /Stonic-AI-Cracked/releases/latest) page.
 2. Download "Rolex-Setup-3.1.24.exe".
 3. Run the installer and follow the on-screen setup wizard.
 4. Launch Rolex from the Start Menu or Desktop shortcut.
